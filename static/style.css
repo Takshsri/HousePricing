@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: black;
+}
+h2{
+    color: aliceblue;
+}
+form {
+    background: white;
+    display: inline-block;
+    padding: 30px;
+    border-radius: 10px;
+    
+}
+
+
+input{
+
+    height: 20px;
+    width: 100px;
+}
